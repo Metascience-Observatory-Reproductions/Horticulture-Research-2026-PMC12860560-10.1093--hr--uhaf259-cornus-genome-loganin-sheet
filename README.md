@@ -11,6 +11,10 @@
 
 Xiang Zhang, Jiangbo Xie, Jiadong Wu, Haoyu Zhang, Zhelun Jin, Qing Liu, Deqiang Zhang. "Chromosome-level genome assembly of Cornus officinalis reveals the evolution of loganin biosynthesis". *Horticulture Research* 13(1), uhaf259 (2026). DOI: [10.1093/hr/uhaf259](https://doi.org/10.1093/hr/uhaf259). Europe PMC: [PMC12860560](https://europepmc.org/article/PMC/PMC12860560).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Supplementary Data.xlsx` is the file `Supplementary Data.xlsx` of the paper's web material (`web_material_uhaf259.zip`). Its sheets are Data S1–S6 (cell A1 of the workbook sheet Data S6, not the article, reads "Syntenic Analysis  of the loganin biosynthesis cluster across plant genomes"), Data S7–S11 (small tables of 9 rows, e.g. "CO2 assimilation (%)" for genotypes WT and OE-2) and "Data s12". The last has the header
@@ -213,7 +217,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 (The stream is NumPy's, so there is no MATLAB/Octave or R replay.)
 
 **Funding stated** (Acknowledgments). "This work was supported by the Project of the National Natural Science Foundation of China (nos. 32170370, and 32370396) and the 111 Project (no. B20050)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
