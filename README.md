@@ -86,7 +86,7 @@ First five and last three rows of 7 of the 339 columns; all columns and rows are
 - **`H` of S001** is blank in the sheet; the stream gives `seed`. It is not counted among the claimed cells. It may be an intentionally inserted missing value; the paper does not say.
 - **A block of 340 standard normals** is drawn between the tissue labels and loganin (`python replay.py --layout`). It is not a column of this sheet and no other sheet matched. It might have been a column dropped before export; this is not verified.
 - **What the table is.** Whether the sheet is a placeholder, an example for a machine-learning workflow or a real data table, and why it carries the name "Data s12", is not stated anywhere I could read.
-- Data S1–S11 were screened by the original run and no other sheet matched (`screen/run_meta.json`: one finding, 2,350 sequences tested in this workbook, 46 matched blocks all in Data s12).
+- Data S1–S11 were screened by the original run and no other sheet matched (the screen's run record: one finding, 2,350 sequences tested in this workbook, 46 matched blocks all in Data s12).
 
 ## Open checks
 
@@ -199,7 +199,6 @@ cover the rest of the reproduction.
 | `replay.py` | regenerates every cell with NumPy only, writes `compare.csv`, exits non-zero on any mismatch; `--layout` prints the stream bookkeeping |
 | `checks.py` | consistency checks that need no generator |
 | `compare.csv` | published, exact generated value and difference for every column |
-| `screen/run_meta.json` | the original screen's run record (inputs, number of findings) |
 | `requirements.txt` | `numpy` |
 | `sources/` | local copies of the supplementary workbook, the three supplementary Word files and the article XML; not committed |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
